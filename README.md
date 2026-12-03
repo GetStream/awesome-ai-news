@@ -2,9 +2,24 @@
 
 AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for developers.
 
+## December 2026
+[Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+[Fish Audio S3 Pro Transcribe](https://fish.audio/s3-pro/): The world's #1 text-to-speech model.
+[AWS Ergo](https://x.com/JeffBezos/status/2127828099622695164?a=ZAn1oM0N0wCJbD1Ezto&s=20): A new [open model](https://www.aboutamazon.com/amazon-ergo) from Amazon.
+[NVIDIA Nemotron 4](https://huggingface.co/nvidia/Nemotron-4-340B-Instruct): Supports long-running coding agents that work for days — and soon, weeks.
+[Google Translate](https://x.com/thefox/status/2128211941432918117?a=FnJFUUShJjL2z7-Biig&s=20): Now powered by Gemini 4 Live Translate
+[Multilingual Meetings in Google Meet](https://x.com/GoogleWorkspace/status/2128188197003780361?a=vbxNpPGSr6VuEzSfAiY&s=20): Powered by Gemini 4 Live Translate
+[Google AI Search](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights): Deeper insights into your Search generative AI.
+[Meet Seed TTS 3](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming): A new text-to-speech model 🎙️ with 80+ control tags support. 
+
 ## November 2026
 - [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/): Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.
+- [Cursor](https://x.com/build/status/2127470300136964424?a=k42zG1lfGGdAslMv7Fc&s=20): Now Grok Build.
+- [Artificial Analysis Mobile Benchmark](https://artificialanalysis.ai/hardware-inference-stack/mobile-phones): Mobile phone benchmarking for on-device models.  
 - [Agentic Manipulation Policies (AMP1 by Apple)](https://apple-aiml-research.github.io/ml-amp/#): AMP1 is a reference harness that provides visual observations, code execution, and direct control of manipulator motion. [Paper](https://arxiv.org/pdf/2611.09892) on arxiv.org.
+- [Olmicro](https://x.com/allen_ai/status/2127440274473292054?a=tjxXIn5-Xzjl-8Fhro8&s=20): Five fully [open small language models](https://github.com/allenai/olmicro) (275M–2.7B).
+- [RightNow Duplex](https://x.com/runinfrai/status/2127345101328523568?a=NIuGbt58dIyBRvVFFHk&s=20): Now [open-source](https://huggingface.co/RightNowAI/duplex-v0).
+- [Meet Xiaomi-Lens-0](https://x.com/XiaomiTech_/status/2127372072162865410?a=XtOFx3sABE47vHk-5jQ&s=20): Open-source 4B [vision-language model](https://xiaomi-research.github.io/xiaomi-lens-0/) that unifies visual grounding, segmentation, and reasoning in a single model.
 - [Embo AI](https://x.com/danijar/status/2124911019562811820?a=yUNsM-08vGGh0sayG18&s=20): Building the brain of a humanoid workforce.
 - [OpenAI OpenWorks](https://openai.com/openworks/): Showing local and small businesses how to benefit and use AI.
 - [gemma.ai](https://gemma.ai/): Explore Gemma Open Models.
