@@ -3,14 +3,14 @@
 AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for developers.
 
 ## December 2026
-[Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
-[Fish Audio S3 Pro Transcribe](https://fish.audio/s3-pro/): The world's #1 text-to-speech model.
-[AWS Ergo](https://x.com/JeffBezos/status/2127828099622695164?a=ZAn1oM0N0wCJbD1Ezto&s=20): A new [open model](https://www.aboutamazon.com/amazon-ergo) from Amazon.
-[NVIDIA Nemotron 4](https://huggingface.co/nvidia/Nemotron-4-340B-Instruct): Supports long-running coding agents that work for days — and soon, weeks.
-[Google Translate](https://x.com/thefox/status/2128211941432918117?a=FnJFUUShJjL2z7-Biig&s=20): Now powered by Gemini 4 Live Translate
-[Multilingual Meetings in Google Meet](https://x.com/GoogleWorkspace/status/2128188197003780361?a=vbxNpPGSr6VuEzSfAiY&s=20): Powered by Gemini 4 Live Translate
-[Google AI Search](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights): Deeper insights into your Search generative AI.
-[Meet Seed TTS 3](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming): A new text-to-speech model 🎙️ with 80+ control tags support. 
+- [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+- [Fish Audio S3 Pro Transcribe](https://fish.audio/s3-pro/): The world's #1 text-to-speech model.
+- [AWS Ergo](https://x.com/JeffBezos/status/2127828099622695164?a=ZAn1oM0N0wCJbD1Ezto&s=20): A new [open model](https://www.aboutamazon.com/amazon-ergo) from Amazon.
+- [NVIDIA Nemotron 4](https://huggingface.co/nvidia/Nemotron-4-340B-Instruct): Supports long-running coding agents that work for days — and soon, weeks.
+- [Google Translate](https://x.com/thefox/status/2128211941432918117?a=FnJFUUShJjL2z7-Biig&s=20): Now powered by Gemini 4 Live Translate
+- [Multilingual Meetings in Google Meet](https://x.com/GoogleWorkspace/status/2128188197003780361?a=vbxNpPGSr6VuEzSfAiY&s=20): Powered by Gemini 4 Live Translate
+- [Google AI Search](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights): Deeper insights into your Search generative AI.
+- [Meet Seed TTS 3](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming): A new text-to-speech model 🎙️ with 80+ control tags support. 
 
 ## November 2026
 - [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/): Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.
