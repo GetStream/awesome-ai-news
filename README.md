@@ -7,6 +7,7 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Fish Audio S3 Pro Transcribe](https://fish.audio/s3-pro/): The world's #1 text-to-speech model.
 - [AWS Ergo](https://x.com/JeffBezos/status/2127828099622695164?a=ZAn1oM0N0wCJbD1Ezto&s=20): A new [open model](https://www.aboutamazon.com/amazon-ergo) from Amazon.
 - [NVIDIA Nemotron 4](https://huggingface.co/nvidia/Nemotron-4-340B-Instruct): Supports long-running coding agents that work for days — and soon, weeks.
+- [Crashtral](https://mistral.ai/news/mistral-crash-dynamics/): Mistral's [open-weight model](https://x.com/MistralAI/status/2128490064321679480?a=_VTuTpUds6RXk5U0Ey8&s=20) for vehicle crash simulation. 
 - [Google Translate](https://x.com/thefox/status/2128211941432918117?a=FnJFUUShJjL2z7-Biig&s=20): Now powered by Gemini 4 Live Translate
 - [Multilingual Meetings in Google Meet](https://x.com/GoogleWorkspace/status/2128188197003780361?a=vbxNpPGSr6VuEzSfAiY&s=20): Powered by Gemini 4 Live Translate
 - [Google AI Search](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights): Deeper insights into your Search generative AI.
