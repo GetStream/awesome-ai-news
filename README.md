@@ -5,6 +5,8 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 ## December 2026
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): Brings precise creative control to your images.
 - [Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev): An open model for precise image editing.
+- [Introducing FLUX 3.1 Video](https://x.com/bfl_ai/status/2130707248989307321?s=20): A reference-to-video generation.
+- [Introducing Familiar-1](https://familiar.io/blog/introducing-familiar-1#benchmarks): Converting text LLMs to duplex models without compromising intelligence.
 - [ElevenAI](https://x.com/ElevenLabs/status/2130695211269623915?s=20): Meeting notes and dictation for the hybrid workforce. [Download](https://elevenlabs.io/elevenai) for Mac. 
 - [Meet MIRAGE by Kyutai](https://kyutai.org/blog/2026-12-08-mirage/): A family of [open-weight](https://github.com/kyutai-labs/mirage) streaming [video models](https://huggingface.co/collections/kyutai/mirage) (0.8B to 9B) that watch a live camera feed and decide, frame by frame, when to speak and when to stay silent. [Paper](https://arxiv.org/abs/2612.11602).
 - [Muse Ember 1.1](https://x.com/MetaforDevs/status/2130333126861922712?s=20): An improved version of Meta AI's lightweight model for everyday coding and agent work.
