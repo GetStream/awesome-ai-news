@@ -6,7 +6,7 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [GPT 6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Expanding what you can build with AI.
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): Brings precise creative control to your images.
 - [Gemini Transcribe Live 1 & Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/): Accurate, robust transcription for real-world audio.
-- [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+- [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/): Real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.
 - [Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev): An open model for precise image editing.
 - [Introducing FLUX 3.1 Video](https://x.com/bfl_ai/status/2130707248989307321?s=20): A reference-to-video generation.
 - [Exa 3.1](https://x.com/ExaAILabs/status/2131107548212478254?s=20): The most capable search model.
