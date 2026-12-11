@@ -3,9 +3,13 @@
 AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for developers.
 
 ## December 2026
+- [GPT 6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Expanding what you can build with AI.
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): Brings precise creative control to your images.
+- [Gemini Transcribe Live 1 & Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/): Accurate, robust transcription for real-world audio.
+- [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
 - [Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev): An open model for precise image editing.
 - [Introducing FLUX 3.1 Video](https://x.com/bfl_ai/status/2130707248989307321?s=20): A reference-to-video generation.
+- [Exa 3.1](https://x.com/ExaAILabs/status/2131107548212478254?s=20): The most capable search model.
 - [Introducing Familiar-1](https://familiar.io/blog/introducing-familiar-1#benchmarks): Converting text LLMs to duplex models without compromising intelligence.
 - [ElevenAI](https://x.com/ElevenLabs/status/2130695211269623915?s=20): Meeting notes and dictation for the hybrid workforce. [Download](https://elevenlabs.io/elevenai) for Mac. 
 - [Meet MIRAGE by Kyutai](https://kyutai.org/blog/2026-12-08-mirage/): A family of [open-weight](https://github.com/kyutai-labs/mirage) streaming [video models](https://huggingface.co/collections/kyutai/mirage) (0.8B to 9B) that watch a live camera feed and decide, frame by frame, when to speak and when to stay silent. [Paper](https://arxiv.org/abs/2612.11602).
@@ -14,7 +18,6 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Qwen 4 35B](https://x.com/Alibaba_Qwen/status/2128672205282435077?a=rHClIaRZIf7fZTtcrXo&s=20): An open-weight general-purpose model to tackle real-world tasks.
 - [Introducing MiniMax M4](https://x.com/MiniMax_AI/status/2128508504067436763?a=ErzR-SuXoUVO49cEQyI&s=20): Scaling Intelligence Under Compute Constraints. [Try](https://code.minimax.io/about) it in Mini Max Code.
 - [Juice1](https://tryjuice.ai/): The first design taste model from [@MagicPathAI](https://x.com/magicpathai). 
-- [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
 - [Fish Audio S3 Pro Transcribe](https://fish.audio/s3-pro/): The world's #1 text-to-speech model.
 - [AWS Ergo](https://x.com/JeffBezos/status/2127828099622695164?a=ZAn1oM0N0wCJbD1Ezto&s=20): A new [open model](https://www.aboutamazon.com/amazon-ergo) from Amazon.
 - [NVIDIA Nemotron 4](https://huggingface.co/nvidia/Nemotron-4-340B-Instruct): Supports long-running coding agents that work for days — and soon, weeks.
