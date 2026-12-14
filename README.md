@@ -7,7 +7,10 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): Brings precise creative control to your images.
 - [Gemini Transcribe Live 1 & Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/): Accurate, robust transcription for real-world audio.
 - [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/): Real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.
+- [🚀 DeepSeek-V4.1-Flash-1214](https://x.com/deepseek_ai/status/2132452693746864478?s=20): Now live across Web, App & API, with stronger agentic capabilities and faster task completion. 
 - [Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev): An open model for precise image editing.
+- [MOSS-Live 1.1](https://www.moss.cn/models/moss-live): A full-duplex, real-time voice AI can listen, speak, and get things done at the same time. 🎙️
+- [MiniMax 4 Highspeed](https://x.com/MiniMax_AI/status/2132492682094133596?s=20): Is now live. 
 - [Introducing FLUX 3.1 Video](https://x.com/bfl_ai/status/2130707248989307321?s=20): A reference-to-video generation.
 - [Exa 3.1](https://x.com/ExaAILabs/status/2131107548212478254?s=20): The most capable search model.
 - [Introducing Familiar-1](https://familiar.io/blog/introducing-familiar-1#benchmarks): Converting text LLMs to duplex models without compromising intelligence.
