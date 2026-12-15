@@ -3,11 +3,13 @@
 AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for developers.
 
 ## December 2026
+- [Meet OpenAI Skydive](https://openai.com/index/meet-skydive/): Use your computer at the speed of thought.
 - [GPT 6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Expanding what you can build with AI.
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): Brings precise creative control to your images.
 - [Gemini Transcribe Live 1 & Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/): Accurate, robust transcription for real-world audio.
 - [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/): Real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.
-- [🚀 DeepSeek-V4.1-Flash-1214](https://x.com/deepseek_ai/status/2132452693746864478?s=20): Now live across Web, App & API, with stronger agentic capabilities and faster task completion. 
+- [🚀 DeepSeek-V4.1-Flash-1214](https://x.com/deepseek_ai/status/2132452693746864478?s=20): Now live across Web, App & API, with stronger agentic capabilities and faster task completion.
+- [Fish Audio Realtime1-Mini](https://fish.audio/realtime1-mini/): An open-weight [speech-to-speech model](https://x.com/FishAudio/status/2132520998893129946?s=20) for voice agents.
 - [Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev): An open model for precise image editing.
 - [MOSS-Live 1.1](https://www.moss.cn/models/moss-live): A full-duplex, real-time voice AI can listen, speak, and get things done at the same time. 🎙️
 - [MiniMax 4 Highspeed](https://x.com/MiniMax_AI/status/2132492682094133596?s=20): Is now live. 
