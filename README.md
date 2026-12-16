@@ -7,7 +7,9 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [GPT 6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Expanding what you can build with AI.
 - [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/): Evolving music generation into co-production.
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): Brings precise creative control to your images.
+- [Introducing Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/): Google's frontier cybersecurity model, built for dual-use and defensive security tasks.
 - [Gemini Transcribe Live 1 & Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/): Accurate, robust transcription for real-world audio.
+- [Introducing Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/): Google's SOTA decision model, with native image, audio, video, PDF, and text support.
 - [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/): Real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.
 - [🚀 DeepSeek-V4.1-Flash-1214](https://x.com/deepseek_ai/status/2132452693746864478?s=20): Now live across Web, App & API, with stronger agentic capabilities and faster task completion.
 - [Fish Audio Realtime1-Mini](https://fish.audio/realtime1-mini/): An open-weight [speech-to-speech model](https://x.com/FishAudio/status/2132520998893129946?s=20) for voice agents.
