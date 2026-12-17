@@ -36,6 +36,7 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Multilingual Meetings in Google Meet](https://x.com/GoogleWorkspace/status/2128188197003780361?a=vbxNpPGSr6VuEzSfAiY&s=20): Powered by Gemini 4 Live Translate
 - [Google AI Search](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights): Deeper insights into your Search generative AI.
 - [Meet Seed TTS 3](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming): A new text-to-speech model 🎙️ with 80+ control tags support. 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Zero-auth Streamable HTTP MCP server, 5 SKILL.md agent skills, and 41 browser-private clinical health calculators and evidence-based reference guides across 8 languages (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021, ADAG HbA1c).
 
 ## November 2026
 - [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/): Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.
