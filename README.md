@@ -3,8 +3,11 @@
 AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for developers.
 
 ## December 2026
+- [Introducing GPT‑Live‑1.2](https://x.com/OpenAI/status/2133960979360985268?s=20): Now with [full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/).
+- [GPT Live 1.2 Instant Connect](https://developers.openai.com/api/docs/guides/voice-webrtc#use-instant-connect): A new API feature in gpt-live-1.2.
 - [Meet OpenAI Skydive](https://openai.com/index/meet-skydive/): Use your computer at the speed of thought.
 - [Meet Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/): Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.
+- [Muse Glimmer 1.5](https://x.com/AIatMeta/status/2134035004175028414?s=20): Pushing the Frontier of [Local Agentic Models](https://research.meta.ai/blog/muse-glimmer-1-5).
 - [Muse Realtime Voice](https://x.com/AIatMeta/status/2133626130967965841?s=20): The [speech-to-speech system](https://research.meta.ai/blog/muse-realtime-voice) that powers voice in @Muse, is now available to developers via the Meta Model API.
 - [GPT 6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Expanding what you can build with AI.
 - [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/): Evolving music generation into co-production.
@@ -19,6 +22,7 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Muse Image 2 and Muse Video 2](https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2): Available in the Meta Model API and Muse Code.
 - [🚀 DeepSeek-V4.1-Flash-1214](https://x.com/deepseek_ai/status/2132452693746864478?s=20): Now live across Web, App & API, with stronger agentic capabilities and faster task completion.
 - [Fish Audio Realtime1-Mini](https://fish.audio/realtime1-mini/): An open-weight [speech-to-speech model](https://x.com/FishAudio/status/2132520998893129946?s=20) for voice agents.
+- [Meet Gemini Helium](https://x.com/GoogleAI/status/2133964671229026316?s=20): Compared to Gemini Hydrogen, [Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) delivers stronger performance with lower latency and cost. 
 - [Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev): An open model for precise image editing.
 - [MOSS-Live 1.1](https://www.moss.cn/models/moss-live): A full-duplex, real-time voice AI can listen, speak, and get things done at the same time. 🎙️
 - [MiniMax 4 Highspeed](https://x.com/MiniMax_AI/status/2132492682094133596?s=20): Is now live. 
@@ -39,7 +43,8 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Google Translate](https://x.com/thefox/status/2128211941432918117?a=FnJFUUShJjL2z7-Biig&s=20): Now powered by Gemini 4 Live Translate
 - [Multilingual Meetings in Google Meet](https://x.com/GoogleWorkspace/status/2128188197003780361?a=vbxNpPGSr6VuEzSfAiY&s=20): Powered by Gemini 4 Live Translate
 - [Google AI Search](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights): Deeper insights into your Search generative AI.
-- [Meet Seed TTS 3](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming): A new text-to-speech model 🎙️ with 80+ control tags support. 
+- [Meet Seed TTS 3](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming): A new text-to-speech model 🎙️ with 80+ control tags support.
+- [Introducing Model Specializer](https://x.com/GoogleResearch/status/2133971515557458158?s=20): Rapid AI prototyping with [Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/). Google Research's experimental autonomous agent system that helps domain experts customize foundation models. 
 
 ## November 2026
 - [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/): Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.
