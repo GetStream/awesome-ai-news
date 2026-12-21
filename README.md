@@ -11,10 +11,12 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Meet Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/): Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.
 - [Muse Glimmer 1.5](https://x.com/AIatMeta/status/2134035004175028414?s=20): Pushing the Frontier of [Local Agentic Models](https://research.meta.ai/blog/muse-glimmer-1-5).
 - [Muse Realtime Voice](https://x.com/AIatMeta/status/2133626130967965841?s=20): The [speech-to-speech system](https://research.meta.ai/blog/muse-realtime-voice) that powers voice in @Muse, is now available to developers via the Meta Model API.
+- [Introducing Voxtral 3.1](https://x.com/MistralAI/status/2135110060615356871?s=20): Multilingual transcription and speech models for AI natives.
 - [GPT 6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Expanding what you can build with AI.
 - [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/): Evolving music generation into co-production.
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): Brings precise creative control to your images.
 - [Introducing Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/): Google's frontier cybersecurity model, built for dual-use and defensive security tasks.
+- [Introducing GPT‑6.2 Cyber](https://openai.com/index/introducing-gpt-6-2-cyber/): cyber-critical models in Daybreak.
 - [Introducing Inkling Interaction](https://thinkingmachines.ai/news/inkling-interaction/): Thinking Machine's [speech-to-speech](https://x.com/thinkymachines/status/2133649998873292857?s=20) interaction model. 
 - [FLiTo](https://huggingface.co/apple/FLiTo): Fast high-fidelity 3D generation via image supervision.
 - [Gemini Transcribe Live 1 & Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/): Accurate, robust transcription for real-world audio.
