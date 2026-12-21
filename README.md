@@ -3,6 +3,8 @@
 AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for developers.
 
 ## December 2026
+- [Introducing OpenAI Voyager](https://openai.com/index/voyager/): A new program giving companies and researchers access to the next major leaps in AI capabilities.
+- [OpenAI](https://openai.com/index/next-generation-game-development/): The next generation of game development.
 - [Introducing GPT‑Live‑1.2](https://x.com/OpenAI/status/2133960979360985268?s=20): Now with [full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/).
 - [GPT Live 1.2 Instant Connect](https://developers.openai.com/api/docs/guides/voice-webrtc#use-instant-connect): A new API feature in gpt-live-1.2.
 - [Meet OpenAI Skydive](https://openai.com/index/meet-skydive/): Use your computer at the speed of thought.
