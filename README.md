@@ -26,6 +26,7 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Muse Image 2 and Muse Video 2](https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2): Available in the Meta Model API and Muse Code.
 - [🚀 DeepSeek-V4.1-Flash-1214](https://x.com/deepseek_ai/status/2132452693746864478?s=20): Now live across Web, App & API, with stronger agentic capabilities and faster task completion.
 - [Fish Audio Realtime1-Mini](https://fish.audio/realtime1-mini/): An open-weight [speech-to-speech model](https://x.com/FishAudio/status/2132520998893129946?s=20) for voice agents.
+- [Meet Kimi K3.2 Flash](https://x.com/Kimi_Moonshot/status/2135195945151471724?s=20): Moonshot AI's first [flash model](https://www.kimi.ai/blog/kimi-k3-2-flash) for everyday work.
 - [Meet Gemini Helium](https://x.com/GoogleAI/status/2133964671229026316?s=20): Compared to Gemini Hydrogen, [Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) delivers stronger performance with lower latency and cost. 
 - [Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev): An open model for precise image editing.
 - [MOSS-Live 1.1](https://www.moss.cn/models/moss-live): A full-duplex, real-time voice AI can listen, speak, and get things done at the same time. 🎙️
