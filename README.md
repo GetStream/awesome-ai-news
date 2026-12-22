@@ -3,6 +3,7 @@
 AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for developers.
 
 ## December 2026
+- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://x.com/claudeai/status/2135097185549070631?s=20): Two intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.
 - [Introducing OpenAI Voyager](https://openai.com/index/voyager/): A new program giving companies and researchers access to the next major leaps in AI capabilities.
 - [OpenAI](https://openai.com/index/next-generation-game-development/): The next generation of game development.
 - [Introducing GPT‑Live‑1.2](https://x.com/OpenAI/status/2133960979360985268?s=20): Now with [full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/).
