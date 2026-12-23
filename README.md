@@ -52,6 +52,7 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Google AI Search](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights): Deeper insights into your Search generative AI.
 - [Meet Seed TTS 3](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming): A new text-to-speech model 🎙️ with 80+ control tags support.
 - [Introducing Model Specializer](https://x.com/GoogleResearch/status/2133971515557458158?s=20): Rapid AI prototyping with [Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/). Google Research's experimental autonomous agent system that helps domain experts customize foundation models. 
+- [Mooncatcher Wire](https://www.mooncatcherwire.com): Free live crypto news wire that ranks stories by market impact, with a daily AI digest and a free MCP server for AI agents.
 
 ## November 2026
 - [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/): Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.
