@@ -13,6 +13,9 @@ AI is changing faster than developers can keep up. This repo is a monthly collec
 - [Meet Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/): Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.
 - [Muse Glimmer 1.5](https://x.com/AIatMeta/status/2134035004175028414?s=20): Pushing the Frontier of [Local Agentic Models](https://research.meta.ai/blog/muse-glimmer-1-5).
 - [Muse Realtime Voice](https://x.com/AIatMeta/status/2133626130967965841?s=20): The [speech-to-speech system](https://research.meta.ai/blog/muse-realtime-voice) that powers voice in @Muse, is now available to developers via the Meta Model API.
+- [Qwen-Audio-4 series](https://x.com/Alibaba_Qwen/status/2138470285439598687?s=20): Three specialized models for real-time speech, recognition, and synthesis.
+- [Telegram TinyASR](https://x.com/durov/status/2137949554876313742?s=20): An on-device speech-to-text model in 75 languages.
+- [Freya TTS Nano Miskal](https://www.freyavoice.ai/miskal): A 5.9 MB [model](https://x.com/alpsencerozturk/status/2138313263465071057?s=20) that turns speech to text. 
 - [Introducing Voxtral 3.1](https://x.com/MistralAI/status/2135110060615356871?s=20): Multilingual transcription and speech models for AI natives.
 - [GPT 6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Expanding what you can build with AI.
 - [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/): Evolving music generation into co-production.
