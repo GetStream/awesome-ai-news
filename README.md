@@ -3,6 +3,7 @@
 AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for developers.
 
 ## December 2026
+- [Grok 5](https://spacexsi.com/news/grok-5): A new frontier model for coding, engineering, and knowledge work. Now in beta. 
 - [Codex Cloud](https://learn.chatgpt.com/docs/cloud): Run coding tasks in the cloud. [Get started](https://learn.chatgpt.com/docs/cloud) in the OpenAI docs.
 - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://x.com/claudeai/status/2135097185549070631?s=20): Two intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.
 - [Introducing OpenAI Voyager](https://openai.com/index/voyager/): A new program giving companies and researchers access to the next major leaps in AI capabilities.
